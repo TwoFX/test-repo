@@ -1,4 +1,4 @@
-Johan This is not the repository for **Lean 4**.
+Johan This is maybe not the repository for **Lean 4**.
 
 
 # About

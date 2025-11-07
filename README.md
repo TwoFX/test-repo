@@ -1,4 +1,4 @@
-This is the repository for **Lean 4**.
+JOhan This is the repository for **Lean 4**.
 
 # About
 
